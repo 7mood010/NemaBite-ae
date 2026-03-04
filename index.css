@@ -1,0 +1,23 @@
+export const TEAM_MEMBERS = [
+  { name: "Mohammed Al Marzooqi", role: "Founder & CEO", slug: "mohammed-al-marzooqi", image: "/pic/marzooqi me.jpg" },
+  { name: "Mansoor Al Hammadi", role: "Co-Founder & COO", slug: "mansoor-al-hammadi", image: "/pic/masnour COO.png" },
+  { name: "Khalifa Bin Katta", role: "CFO", slug: "khalifa-bin-katta", image: "/pic/khalifabinkatta.png" },
+  { name: "Rashid Ismail", role: "CPDO", slug: "rashid-ismail", image: "/pic/Rashid.png" },
+  { name: "Ahmed Al Jaafari", role: "CCO", slug: "ahmed-al-jaafari", image: "/pic/Ahmed.png" },
+  { name: "Humaid", role: "CHRO", slug: "humaid", image: "/pic/humaid.png" },
+  { name: "Khaled Salem", role: "CCXO", slug: "khaled-salem", image: "/pic/Khalid.png" },
+  { name: "Khalifa Khalil", role: "CPO", slug: "khalifa-khalil", image: "/pic/khalifa khalil .png" },
+  { name: "Noor Aljaberi", role: "CTRO", slug: "noor-aljaberi", image: "/pic/noor.53.37 AM (1).jpeg" },
+  { name: "Alya Kabaani", role: "CMO", slug: "alya-kabaani", image: "" },
+  { name: "Shamsa Al Qubaisi", role: "CBO", slug: "shamsa-al-qubaisi", image: "" },
+  { name: "Dr. Mohammed", role: "Team Advisor ", slug: "dr-mohammed", image: "/pic/dr.mohammed.png" },
+];
+
+export const LINKS = {
+  customerForm: "https://nutritious-lan-348.notion.site/e397af90d6804a0584fe161ec46bd7c8?pvs=105",
+  businessForm: "https://nutritious-lan-348.notion.site/9dcd94c75810474cbc434c6327082e2f?pvs=105",
+  email: "info@nemabite-ae.com",
+  ceoEmail: "ceo.almarzooqi@nemabite-ae.com",
+  phone: "0566650542",
+  instagram: "https://www.instagram.com/nema_bite?igsh=MThnbTFhMjQybTRodQ%3D%3D&utm_source=qr",
+};
